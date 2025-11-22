@@ -1,0 +1,135 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: beige;
+    margin: 0;
+    padding: 0;
+    color: #270909;
+    background-image: url(UKsvJ21RSXK167Uz16Khcw.webp);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    
+    
+}
+
+
+header {
+    height: 200px;
+    background: linear-gradient(180deg, #2c0071, #a987dc);
+    background-color: #4CAF50;
+    color: white;
+    text-shadow: #a987dc;
+    padding: 10px 0;
+    text-align: center;
+}
+header h1 {
+   
+    font-size: 3.5em;
+}
+header p {
+    margin: 5px 0;
+    font-size: 1.2em;
+}
+aside{
+    text-align: right;
+}
+aside button {
+    
+    background-color: rgb(206, 206, 215);
+    border-radius: 20px;
+    border-color:  #a987dc;
+    text-decoration: none;
+}
+nav {
+    
+    background: linear-gradient(130deg, rgb(50, 50, 149), rgb(188, 188, 196));
+    padding: 10px;
+    text-align: center;
+    
+}
+nav ul {
+    
+    display: flex;
+    justify-content: space-between;
+}
+ nav ul li {
+    border-radius: 10px;
+    border-color: black;
+ }
+nav a {
+    color: wheat;
+    text-decoration: none;
+    margin: 0 15PX;
+    font-weight: bold;
+}
+nav a:hover {
+    color:aliceblue ;
+}
+section {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    color: rgb(16, 16, 16);
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+.skills , .proj, .about, .contact      {
+    margin-bottom: 40px;
+    background: rgb(201, 180, 180);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba;
+}
+footer {
+    background: linear-gradient(180deg, #2c0071, #a987dc);
+    text-align: center;
+    padding: 10px 0;
+   
+    color: #e3eded;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+.skills ul, .proj ul {
+    columns: 3;
+    -webkit-columns: 1;
+    -moz-columns: 2;
+    gap: 10px;
+    -webkit-gap:30px;
+}
+.proj {
+    height: 230px;
+
+}
+.skills li, .proj li {
+    
+    margin-bottom: 20px;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: #ecf0f1;
+}
+
+.cont {
+    border: 50px;
+    
+    align-items: center;
+    margin-right: 10px;
+    align-content: center;
+    
+    border-color: black;
+    margin: auto;
+    border-width: 20px;
+    box-sizing: content-box;
+
+}
+form {
+    border-color: black;
+    border: 20px;
+    
+}

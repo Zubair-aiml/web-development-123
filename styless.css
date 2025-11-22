@@ -1,0 +1,22 @@
+.container {
+    display: flex;
+    background-color: rgb(red, green, blue);
+    flex-direction: row-reverse;
+    justify-content: center;
+}
+.container div {
+    background-color: rgb;
+    margin: 10px;
+    padding: 20px;
+}
+.container1{
+    display: grid;
+    background-color: rgb(red, green, blue);
+    justify-content: center;
+    grid-template-columns: auto auto auto;
+    grid: 10px;
+}
+.container1 span {
+    background-color:aliceblue ;
+    border: 2px solid black;
+}

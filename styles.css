@@ -1,0 +1,192 @@
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-image: url(360_F_391202686_xG3fhgjJigKuqvCm36B7gMH5jfxhZLYM\ \ 111.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.site-header {
+    align-items: center;
+    justify-content: space-between;
+    display: flex ;
+    position: sticky;  
+    background-color: rgb(86, 86, 86);
+    padding: 15PX 20px;
+
+    
+}
+img {
+    size: 20px;
+    border-radius: 30%;
+    width: 100%;
+    height: 300px;
+}
+.s {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+}
+.s input {
+    padding: 6px 12px;
+    border: none;
+    outline: none;
+}
+.s button {
+    border: none;
+    outline: none;
+    padding: 6px 12px;
+    align-items: center;
+    margin-top: 0;
+    border-radius: 0%;
+   
+   
+}
+.s button:hover {
+    transition: 0.2s ease;
+    animation: fadein 0.1s ease-in-out;
+    transform: translateX(0.2);
+}
+.main-nav ul{
+    margin-right: 10px;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.main-nav ul li {
+    display: inline-block;
+    margin-right: 15px;
+}
+h1{
+    margin: 0;
+    text-align: left;
+    text-shadow: 2px 2px rgb(75, 76, 76);
+    font-size: 30px ;
+}
+h2{
+    text-align: center;
+    text-decoration: underline;
+}
+aside {
+    flex: 1; /* Aside takes up less space */
+    background-color: #f0f0f0;
+    padding: 15px;
+    margin-left: 20px;
+    border-left: 1px solid #ccc;
+    position: fixed;
+    right: 20px;
+  }
+  
+.footer {
+    position: static; 
+    bottom: 0; 
+    
+    background-color: rgb(7, 6, 6); 
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+.prod {
+    display: grid;
+    grid-template-columns:auto auto auto ;
+    gap: 20px;
+    padding: 20px;
+}
+.shirt{
+    grid-template-columns: auto;
+   
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgb(0,0,0,0.01);
+    text-align: center;
+    background-color: antiquewhite;
+    
+}
+.shirt img{
+   
+    margin: auto;
+    width: max-content;
+    height: max-content;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: antiquewhite ;
+    gap: 20px;
+}
+.shirt img:hover{
+    transform: scale(1.02);
+    animation: fadeout is ease-in-out;
+
+}
+.shirt h3{
+    margin: 10PX 0 5PX;
+    color: red;
+    background-color: antiquewhite;
+
+}
+.shirt p {
+    color: aqua;
+    background-color: antiquewhite;
+}
+button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10PX 15PX;
+    background: #007BFF;
+    color: #fff;
+    border-radius: 15px;
+    text-decoration: none;
+}
+button:hover {
+    background-color: #d3660d;
+    transform: translateX(-3px);
+}
+.ff-cont {
+    
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+.ff-sec {
+    list-style-type: none;
+    text-decoration: none;
+    width: 22%;
+    min-width: 200px;
+    margin-bottom: 20px;
+}
+.ff-sec h3{
+    text-align: center;
+    margin-bottom: 15px;
+}
+.ff-sec h4{
+    text-align: center;
+    margin-bottom: 15px;
+}
+.ff-sec ul {
+    list-style-type: none;
+    text-align: left;
+}
+.back-to-top {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: aqua;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+.back-to-top:hover {
+    background-color: #007BFF;
+    transform: translateX(-3px);
+}
+
+
